@@ -1,5 +1,5 @@
 My goal is to incorporate ALL of the API's that [Sonarr](https://github.com/Sonarr/Sonarr/wiki/API) provides into this class.  
-Below is the list of the API's, and whether or not they've been included:
+Below is the list of the API's, and whether or not they've been included to date:
 
 ***
 
